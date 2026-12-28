@@ -1,0 +1,92 @@
+[
+  {
+    "file": "ref_0.jpg",
+    "true": "Pothos (Ivy arum)",
+    "top3": [
+      {
+        "label": "Pothos (Ivy arum)",
+        "prob": 0.9085
+      },
+      {
+        "label": "Chinese evergreen (Aglaonema)",
+        "prob": 0.023
+      },
+      {
+        "label": "Dumb Cane (Dieffenbachia spp.)",
+        "prob": 0.0175
+      }
+    ]
+  },
+  {
+    "file": "ref_1.jpg",
+    "true": "English Ivy (Hedera helix)",
+    "top3": [
+      {
+        "label": "English Ivy (Hedera helix)",
+        "prob": 0.5185
+      },
+      {
+        "label": "Begonia (Begonia spp.)",
+        "prob": 0.468
+      },
+      {
+        "label": "Iron Cross begonia (Begonia masoniana)",
+        "prob": 0.0049
+      }
+    ]
+  },
+  {
+    "file": "ref_2.jpg",
+    "true": "Orchid",
+    "top3": [
+      {
+        "label": "Orchid",
+        "prob": 0.9998
+      },
+      {
+        "label": "African Violet (Saintpaulia ionantha)",
+        "prob": 0.0001
+      },
+      {
+        "label": "Tradescantia",
+        "prob": 0.0001
+      }
+    ]
+  },
+  {
+    "file": "ref_3.jpg",
+    "true": "Asparagus Fern (Asparagus setaceus)",
+    "top3": [
+      {
+        "label": "Asparagus Fern (Asparagus setaceus)",
+        "prob": 0.9999
+      },
+      {
+        "label": "Ponytail Palm (Beaucarnea recurvata)",
+        "prob": 0.0001
+      },
+      {
+        "label": "Boston Fern (Nephrolepis exaltata)",
+        "prob": 0.0
+      }
+    ]
+  },
+  {
+    "file": "ref_4.jpg",
+    "true": "English Ivy (Hedera helix)",
+    "top3": [
+      {
+        "label": "English Ivy (Hedera helix)",
+        "prob": 0.9807
+      },
+      {
+        "label": "Elephant Ear (Alocasia spp.)",
+        "prob": 0.0151
+      },
+      {
+        "label": "Monstera Deliciosa (Monstera deliciosa)",
+        "prob": 0.0039
+      }
+    ]
+  }
+]

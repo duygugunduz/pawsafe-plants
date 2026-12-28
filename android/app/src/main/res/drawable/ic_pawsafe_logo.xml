@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PawSafe logosu: pati + yaprak (vektör; her boyutta keskin) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="96dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <!-- dört parmak yastığı -->
+    <path android:fillColor="#244B3B" android:pathData="M15,44 a9,11 -20 1,0 18,0 a9,11 -20 1,0 -18,0z"/>
+    <path android:fillColor="#244B3B" android:pathData="M30,27 a9,12 0 1,0 18,0 a9,12 0 1,0 -18,0z"/>
+    <path android:fillColor="#244B3B" android:pathData="M52,27 a9,12 0 1,0 18,0 a9,12 0 1,0 -18,0z"/>
+    <path android:fillColor="#244B3B" android:pathData="M67,44 a9,11 20 1,0 18,0 a9,11 20 1,0 -18,0z"/>
+    <!-- ana yastık -->
+    <path android:fillColor="#244B3B" android:pathData="M50,48 C36,48 24,62 24,73 C24,84 36,88 50,85 C64,88 76,84 76,73 C76,62 64,48 50,48z"/>
+    <!-- yaprak -->
+    <path android:fillColor="#7DB46C" android:pathData="M42,82 C44,66 58,56 78,57 C76,73 64,84 42,82z"/>
+    <path android:strokeColor="#F5F3EA" android:strokeWidth="2.2" android:strokeLineCap="round" android:pathData="M47,79 L70,62"/>
+</vector>

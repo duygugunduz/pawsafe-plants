@@ -1,0 +1,16 @@
+katman,tur,cikis,parametre
+image,InputLayer,"(224, 224, 3)",0
+rescaling_1,Rescaling,"(224, 224, 3)",0
+input_layer_7,InputLayer,"(224, 224, 3)",0
+stem,Sequential,"(56, 56, 96)",4896
+stage_0,3 ConvNeXt bloğu,"(56, 56, 96)",237888
+downsampling_block_0,Sequential,"(28, 28, 192)",74112
+stage_1,3 ConvNeXt bloğu,"(28, 28, 192)",918144
+downsampling_block_1,Sequential,"(14, 14, 384)",295680
+stage_2,9 ConvNeXt bloğu,"(14, 14, 384)",10817280
+downsampling_block_2,Sequential,"(7, 7, 768)",1181184
+stage_3,3 ConvNeXt bloğu,"(7, 7, 768)",14289408
+layer_normalization_1,LayerNormalization,"(7, 7, 768)",1536
+global_average_pooling2d_1,GlobalAveragePooling2D,"(768,)",0
+dropout_1,Dropout,"(768,)",0
+probs,Dense,"(47,)",36143

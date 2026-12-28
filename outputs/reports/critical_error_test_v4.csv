@@ -1,0 +1,5 @@
+hayvan,yontem,zehirli_goruntu,kritik_hata,kritik_hata_orani,guvenli_goruntu,gereksiz_uyari_orani
+kedi,Yalnızca ilk tahmin,1396,19,0.013610315186246419,612,0.0457516339869281
+kedi,Güvenlik kuralı (eşik 0.85),1396,5,0.0035816618911174787,612,0.13071895424836602
+köpek,Yalnızca ilk tahmin,1324,26,0.019637462235649546,684,0.03508771929824561
+köpek,Güvenlik kuralı (eşik 0.85),1324,7,0.005287009063444109,684,0.11403508771929824

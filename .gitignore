@@ -1,0 +1,36 @@
+# --- Gizli bilgiler: ASLA git'e girmez ---
+kaggle.json
+.kaggle/
+.env
+
+# --- Ham ve büyük veri ---
+data/raw/*
+!data/raw/.gitkeep
+
+# --- Büyük model dosyaları ---
+outputs/models/*.keras
+outputs/models/*.h5
+outputs/models/*.tflite
+outputs/models/checkpoints/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Android ---
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+
+# --- Gerçek dünya testi: kişisel fotoğraflar (git dışı) ---
+data/real_world/
+
+# Veri setinden alınan referans görüntüler (yeniden dağıtılmaz)
+android/app/src/debug/assets/reference/*.jpg

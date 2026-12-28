@@ -1,0 +1,48 @@
+label,train,val,test,toplam,train_oran
+African Violet (Saintpaulia ionantha),234,50,50,334,0.701
+Aloe Vera,176,38,37,251,0.701
+Anthurium (Anthurium andraeanum),318,68,68,454,0.7
+Areca Palm (Dypsis lutescens),130,27,28,185,0.703
+Asparagus Fern (Asparagus setaceus),116,25,24,165,0.703
+Begonia (Begonia spp.),165,35,36,236,0.699
+Bird of Paradise (Strelitzia reginae),125,27,27,179,0.698
+Birds Nest Fern (Asplenium nidus),201,43,43,287,0.7
+Boston Fern (Nephrolepis exaltata),215,46,46,307,0.7
+Calathea,231,50,49,330,0.7
+Cast Iron Plant (Aspidistra elatior),186,40,40,266,0.699
+Chinese Money Plant (Pilea peperomioides),265,57,57,379,0.699
+Chinese evergreen (Aglaonema),357,76,77,510,0.7
+Christmas Cactus (Schlumbergera bridgesii),217,47,46,310,0.7
+Chrysanthemum,144,31,31,206,0.699
+Ctenanthe,239,51,52,342,0.699
+Daffodils (Narcissus spp.),292,62,63,417,0.7
+Dracaena,183,39,39,261,0.701
+Dumb Cane (Dieffenbachia spp.),377,81,81,539,0.699
+Elephant Ear (Alocasia spp.),232,50,50,332,0.699
+English Ivy (Hedera helix),168,36,36,240,0.7
+Hyacinth (Hyacinthus orientalis),221,48,47,316,0.699
+Iron Cross begonia (Begonia masoniana),186,40,40,266,0.699
+Jade plant (Crassula ovata),247,53,53,353,0.7
+Kalanchoe,91,19,20,130,0.7
+Lilium (Hemerocallis),335,72,72,479,0.699
+Lily of the valley (Convallaria majalis),290,62,62,414,0.7
+Money Tree (Pachira aquatica),248,53,54,355,0.699
+Monstera Deliciosa (Monstera deliciosa),380,81,82,543,0.7
+Orchid,162,35,35,232,0.698
+Parlor Palm (Chamaedorea elegans),229,49,49,327,0.7
+Peace lily,265,57,57,379,0.699
+Poinsettia (Euphorbia pulcherrima),213,46,46,305,0.698
+Polka Dot Plant (Hypoestes phyllostachya),237,51,50,338,0.701
+Ponytail Palm (Beaucarnea recurvata),137,29,29,195,0.703
+Pothos (Ivy arum),169,36,36,241,0.701
+Prayer Plant (Maranta leuconeura),279,59,60,398,0.701
+Rattlesnake Plant (Calathea lancifolia),221,48,47,316,0.699
+Rubber Plant (Ficus elastica),204,43,44,291,0.701
+Sago Palm (Cycas revoluta),139,30,30,199,0.698
+Schefflera,227,49,49,325,0.698
+Snake plant (Sanseviera),272,58,58,388,0.701
+Tradescantia,237,51,50,338,0.701
+Tulip,236,51,50,337,0.7
+Venus Flytrap,138,30,29,197,0.701
+Yucca,46,10,9,65,0.708
+ZZ Plant (Zamioculcas zamiifolia),304,65,66,435,0.699

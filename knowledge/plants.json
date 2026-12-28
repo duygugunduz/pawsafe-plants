@@ -1,0 +1,1449 @@
+{
+  "African Violet (Saintpaulia ionantha)": {
+    "tr_name": "Afrika menekşesi",
+    "scientific_name": "Saintpaulia ionantha",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/african-violet"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Aloe Vera": {
+    "tr_name": "Aloe vera (sarısabır)",
+    "scientific_name": "Aloe vera",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Halsizlik"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Halsizlik"
+      ]
+    },
+    "toxic_parts": "yaprak",
+    "toxic_principle": "Saponins, anthraquinones",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe",
+      "https://plants.ces.ncsu.edu/plants/aloe-vera/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Anthurium (Anthurium andraeanum)": {
+    "tr_name": "Antoryum",
+    "scientific_name": "Anthurium andraeanum",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda şişlik",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda şişlik",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "çiçek, meyve, yaprak, kök/soğan, özsu, tohum, gövde",
+    "toxic_principle": "Insoluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/flamingo-flower",
+      "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA kaydı aynı cinsten Anthurium scherzeranum içindir.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Areca Palm (Dypsis lutescens)": {
+    "tr_name": "Areka palmiyesi",
+    "scientific_name": "Dypsis lutescens",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/areca-palm"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Asparagus Fern (Asparagus setaceus)": {
+    "tr_name": "Süs kuşkonmazı",
+    "scientific_name": "Asparagus setaceus",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Karın ağrısı",
+        "Deride tahriş (dermatit)",
+        "Mide rahatsızlığı"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Karın ağrısı",
+        "Deride tahriş (dermatit)",
+        "Mide rahatsızlığı"
+      ]
+    },
+    "toxic_parts": "meyve, özsu",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/asparagus-fern",
+      "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA kaydı A. densiflorus içindir; 'Plumosa Fern' (A. setaceus) aynı kayıtta takma ad olarak geçer.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Begonia (Begonia spp.)": {
+    "tr_name": "Begonya",
+    "scientific_name": "Begonia spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "kök/soğan, özsu",
+    "toxic_principle": "Soluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/begonia",
+      "https://plants.ces.ncsu.edu/plants/begonia/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Bird of Paradise (Strelitzia reginae)": {
+    "tr_name": "Cennet kuşu çiçeği",
+    "scientific_name": "Strelitzia reginae",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "Bulantı",
+        "Uyuşukluk"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "Bulantı",
+        "Uyuşukluk"
+      ]
+    },
+    "toxic_parts": "",
+    "toxic_principle": "GI irritants",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/bird-paradise-flower"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Birds Nest Fern (Asplenium nidus)": {
+    "tr_name": "Kuş yuvası eğreltiotu",
+    "scientific_name": "Asplenium nidus",
+    "cat": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "basis": "yok",
+    "note": "ASPCA'da Asplenium nidus kaydı yok (yalnızca A. bulbiferum, zehirsiz). Evcil hayvana özgü kaynak bulunamadı.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Boston Fern (Nephrolepis exaltata)": {
+    "tr_name": "Boston eğreltiotu",
+    "scientific_name": "Nephrolepis exaltata",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/boston-fern"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Calathea": {
+    "tr_name": "Kalatya",
+    "scientific_name": "Calathea spp.",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Cast Iron Plant (Aspidistra elatior)": {
+    "tr_name": "Aspidistra (kuşdili)",
+    "scientific_name": "Aspidistra elatior",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/cast-iron-plant"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Chinese Money Plant (Pilea peperomioides)": {
+    "tr_name": "Çin para bitkisi (Pilea)",
+    "scientific_name": "Pilea peperomioides",
+    "cat": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "basis": "yok",
+    "note": "ASPCA'da P. peperomioides kaydı yok; diğer Pilea türleri zehirsiz listelenmiş ama tür farklı. Evcil hayvana özgü kaynak bulunamadı.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Chinese evergreen (Aglaonema)": {
+    "tr_name": "Aglaonema",
+    "scientific_name": "Aglaonema spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda şişlik",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda şişlik",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, tohum, gövde",
+    "toxic_principle": "Insoluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chinese-evergreen",
+      "https://plants.ces.ncsu.edu/plants/aglaonema/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Christmas Cactus (Schlumbergera bridgesii)": {
+    "tr_name": "Yılbaşı kaktüsü",
+    "scientific_name": "Schlumbergera bridgesii",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/christmas-cactus"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Chrysanthemum": {
+    "tr_name": "Kasımpatı",
+    "scientific_name": "Chrysanthemum spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Koordinasyon bozukluğu",
+        "Deride tahriş (dermatit)"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Koordinasyon bozukluğu",
+        "Deride tahriş (dermatit)"
+      ]
+    },
+    "toxic_parts": "yaprak, kök/soğan, özsu",
+    "toxic_principle": "Sesquiterpene, lactones, pyrethrins and other potential irritants",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/chrysanthemum",
+      "https://plants.ces.ncsu.edu/plants/chrysanthemum/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Ctenanthe": {
+    "tr_name": "Ctenanthe",
+    "scientific_name": "Ctenanthe spp.",
+    "cat": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "basis": "yok",
+    "note": "ASPCA ve NC State'te kayıt yok. Evcil hayvana özgü kaynak bulunamadı.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Daffodils (Narcissus spp.)": {
+    "tr_name": "Nergis",
+    "scientific_name": "Narcissus spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Titreme",
+        "Havale / nöbet",
+        "Düşük tansiyon",
+        "Kalp ritim bozukluğu"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Titreme",
+        "Havale / nöbet",
+        "Düşük tansiyon",
+        "Kalp ritim bozukluğu"
+      ]
+    },
+    "toxic_parts": "çiçek, yaprak, kök/soğan, gövde",
+    "toxic_principle": "Lycorine and other alkaloids",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/daffodil",
+      "https://plants.ces.ncsu.edu/plants/narcissus/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Dracaena": {
+    "tr_name": "Dracaena (ejder ağacı)",
+    "scientific_name": "Dracaena spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma (bazen kanlı)",
+        "Durgunluk / halsizlik",
+        "İştahsızlık",
+        "Göz bebeklerinde büyüme (kedi)"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma (bazen kanlı)",
+        "Durgunluk / halsizlik",
+        "İştahsızlık"
+      ]
+    },
+    "toxic_parts": "meyve, yaprak, özsu",
+    "toxic_principle": "Saponins",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dracaena",
+      "https://plants.ces.ncsu.edu/plants/dracaena/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Dumb Cane (Dieffenbachia spp.)": {
+    "tr_name": "Difenbahya",
+    "scientific_name": "Dieffenbachia spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "",
+    "toxic_principle": "Insoluble calcium oxalates, proteolytic enzyme",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/dieffenbachia"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Elephant Ear (Alocasia spp.)": {
+    "tr_name": "Fil kulağı (alokasya)",
+    "scientific_name": "Alocasia spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda şişlik",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda şişlik",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, tohum, gövde",
+    "toxic_principle": "Insoluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/alocasia",
+      "https://plants.ces.ncsu.edu/plants/alocasia/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "English Ivy (Hedera helix)": {
+    "tr_name": "Duvar sarmaşığı",
+    "scientific_name": "Hedera helix",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Karın ağrısı"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Karın ağrısı"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, özsu, tohum, gövde",
+    "toxic_principle": "Triterpenoid saponins (hederagenin)",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/english-ivy",
+      "https://plants.ces.ncsu.edu/plants/hedera-helix/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Hyacinth (Hyacinthus orientalis)": {
+    "tr_name": "Sümbül",
+    "scientific_name": "Hyacinthus orientalis",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Durgunluk / halsizlik",
+        "Titreme"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Durgunluk / halsizlik",
+        "Titreme"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, özsu, tohum, gövde",
+    "toxic_principle": "Possibly narcissus-like alkaloids",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/hyacinth",
+      "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Iron Cross begonia (Begonia masoniana)": {
+    "tr_name": "Demir haç begonyası",
+    "scientific_name": "Begonia masoniana",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "kök/soğan, özsu",
+    "toxic_principle": "Soluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/iron-cross-begonia",
+      "https://plants.ces.ncsu.edu/plants/begonia-masoniana/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Jade plant (Crassula ovata)": {
+    "tr_name": "Yeşim bitkisi (Crassula)",
+    "scientific_name": "Crassula ovata",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "Durgunluk / halsizlik",
+        "Koordinasyon bozukluğu"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Kusma",
+        "Durgunluk / halsizlik",
+        "Koordinasyon bozukluğu"
+      ]
+    },
+    "toxic_parts": "",
+    "toxic_principle": "Unknown",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/jade-plant"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA kaydı Crassula argentea adını kullanır (C. ovata'nın eş anlamlısı).",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Kalanchoe": {
+    "tr_name": "Kalanşo",
+    "scientific_name": "Kalanchoe spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Kalp ritim bozukluğu"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "İshal",
+        "Kalp ritim bozukluğu"
+      ]
+    },
+    "toxic_parts": "çiçek, meyve, yaprak, kök/soğan, özsu, tohum, gövde",
+    "toxic_principle": "Bufodienolides",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/kalanchoe",
+      "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Lilium (Hemerocallis)": {
+    "tr_name": "Zambak / gün zambağı",
+    "scientific_name": "Lilium spp. + Hemerocallis spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "Halsizlik",
+        "İştahsızlık",
+        "Böbrek yetmezliği",
+        "Ölüm"
+      ]
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "Unknown",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lily",
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/day-lilies-many-varieties"
+    ],
+    "basis": "ASPCA",
+    "note": "Sınıf iki cinsi birleştirir; ikisi de kedide böbrek yetmezliği yapar, köpek için ASPCA ikisini de zehirsiz sayar.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Lily of the valley (Convallaria majalis)": {
+    "tr_name": "İnci çiçeği",
+    "scientific_name": "Convallaria majalis",
+    "cat": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "Nöbet",
+        "Düşük tansiyon",
+        "Kalp ritim bozukluğu",
+        "Yön kaybı / sersemlik",
+        "Koma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "Nöbet",
+        "Düşük tansiyon",
+        "Kalp ritim bozukluğu",
+        "Yön kaybı / sersemlik",
+        "Koma"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, özsu, tohum, gövde",
+    "toxic_principle": "Cardenolides (convallarin, and others)",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lily-valley",
+      "https://plants.ces.ncsu.edu/plants/convallaria-majalis/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Money Tree (Pachira aquatica)": {
+    "tr_name": "Para ağacı (Pachira)",
+    "scientific_name": "Pachira aquatica",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA zehirsiz sayar ama yenirse bulantı, kusma, yumuşak dışkı olabileceğini yazar.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Monstera Deliciosa (Monstera deliciosa)": {
+    "tr_name": "Deve tabanı",
+    "scientific_name": "Monstera deliciosa",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, tohum, gövde",
+    "toxic_principle": "Insoluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant",
+      "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Orchid": {
+    "tr_name": "Orkide",
+    "scientific_name": "Phalaenopsis spp. (veri setindeki baskın tür)",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/phalaenopsis-orchid"
+    ],
+    "basis": "ASPCA",
+    "note": "Sınıf birçok orkide cinsini içerebilir; ASPCA kaydı Phalaenopsis içindir (listedeki diğer orkideler de zehirsiz).",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Parlor Palm (Chamaedorea elegans)": {
+    "tr_name": "Salon palmiyesi",
+    "scientific_name": "Chamaedorea elegans",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/parlor-palm"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Peace lily": {
+    "tr_name": "Barış çiçeği (spatifilum)",
+    "scientific_name": "Spathiphyllum spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "yaprak",
+    "toxic_principle": "Insoluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/peace-lily",
+      "https://plants.ces.ncsu.edu/plants/spathiphyllum/"
+    ],
+    "basis": "ASPCA",
+    "note": "Gerçek zambak (Lilium) değildir; kedide böbrek yetmezliği yapmaz.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Poinsettia (Euphorbia pulcherrima)": {
+    "tr_name": "Atatürk çiçeği",
+    "scientific_name": "Euphorbia pulcherrima",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "Ağız ve midede tahriş"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "Ağız ve midede tahriş"
+      ]
+    },
+    "toxic_parts": "özsu",
+    "toxic_principle": "Irritant sap",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/poinsettia",
+      "https://plants.ces.ncsu.edu/plants/euphorbia-pulcherrima/"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA: zehirliliği genellikle abartılır.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Polka Dot Plant (Hypoestes phyllostachya)": {
+    "tr_name": "Benekli yaprak (hipoestes)",
+    "scientific_name": "Hypoestes phyllostachya",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "Unknown",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/polka-dot-plant"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA zehirsiz sayar ama hafif kusma/ishal olabileceğini yazar.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Ponytail Palm (Beaucarnea recurvata)": {
+    "tr_name": "Fil ayağı",
+    "scientific_name": "Beaucarnea recurvata",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/pony-tail"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Pothos (Ivy arum)": {
+    "tr_name": "Salon sarmaşığı (potos)",
+    "scientific_name": "Epipremnum aureum",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "çiçek, meyve, yaprak, kök/soğan, tohum, gövde",
+    "toxic_principle": "Insoluble calcium oxalates",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos",
+      "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Prayer Plant (Maranta leuconeura)": {
+    "tr_name": "Dua çiçeği (maranta)",
+    "scientific_name": "Maranta leuconeura",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA 'Prayer Plant' kaydında bilimsel ad Calathea insignis yazılı; Maranta leuconeura ile birebir eşleşmez. Kontrol edilmeli.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Rattlesnake Plant (Calathea lancifolia)": {
+    "tr_name": "Çıngıraklı yılan bitkisi",
+    "scientific_name": "Goeppertia (Calathea) lancifolia",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/calathea-lancifolia-3"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA 'Calathea Lancifolia' kaydı Calathea insignis adını kullanır (eş anlamlı).",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Rubber Plant (Ficus elastica)": {
+    "tr_name": "Kauçuk bitkisi",
+    "scientific_name": "Ficus elastica",
+    "cat": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": [],
+      "caution": "NC State bu bitkiyi kedi ve köpekler için sorunlu olarak işaretliyor, ama derecesini ve belirtilerini yazmıyor. Evcil hayvanından uzak tut."
+    },
+    "dog": {
+      "toxic": null,
+      "severity": null,
+      "symptoms": [],
+      "caution": "NC State bu bitkiyi kedi ve köpekler için sorunlu olarak işaretliyor, ama derecesini ve belirtilerini yazmıyor. Evcil hayvanından uzak tut."
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/ficus-elastica/",
+      "https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list",
+      "https://www.aspca.org/pet-care/animal-poison-control/dogs-plant-list"
+    ],
+    "basis": "NC State (yalnızca uyarı etiketi)",
+    "note": "ASPCA'da yalnızca Ficus benjamina ('Indian Rubber Plant', zehirli) var; F. elastica için ASPCA kaydı yok. NC State yalnızca 'Problem for Cats / Dogs' etiketi veriyor; nedeni, derecesi ve belirtisi yazmıyor.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-25"
+  },
+  "Sago Palm (Cycas revoluta)": {
+    "tr_name": "Sikas (sago palmiyesi)",
+    "scientific_name": "Cycas revoluta",
+    "cat": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "Kanlı/siyah dışkı",
+        "Sarılık",
+        "Aşırı susama",
+        "Kanlı mide-bağırsak iltihabı",
+        "Morarma",
+        "Pıhtılaşma bozukluğu",
+        "Karaciğer hasarı / yetmezliği",
+        "Ölüm"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "severe",
+      "symptoms": [
+        "Kusma",
+        "Kanlı/siyah dışkı",
+        "Sarılık",
+        "Aşırı susama",
+        "Kanlı mide-bağırsak iltihabı",
+        "Morarma",
+        "Pıhtılaşma bozukluğu",
+        "Karaciğer hasarı / yetmezliği",
+        "Ölüm"
+      ]
+    },
+    "toxic_parts": "kabuk, çiçek, meyve, yaprak, kök/soğan, özsu, tohum",
+    "toxic_principle": "Cycasin",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/sago-palm",
+      "https://plants.ces.ncsu.edu/plants/cycas-revoluta/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Schefflera": {
+    "tr_name": "Şeflera",
+    "scientific_name": "Schefflera spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Ağızda tahriş",
+        "Ağız, dil ve dudaklarda yanma",
+        "Aşırı salya",
+        "Yutma güçlüğü",
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "",
+    "toxic_principle": "Calcium oxalate crystals",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/schefflera"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Snake plant (Sanseviera)": {
+    "tr_name": "Paşa kılıcı",
+    "scientific_name": "Dracaena (Sansevieria) trifasciata",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "Bulantı",
+        "İshal"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "Bulantı",
+        "İshal"
+      ]
+    },
+    "toxic_parts": "çiçek, meyve, yaprak, kök/soğan, özsu, gövde",
+    "toxic_principle": "Saponins",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant",
+      "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Tradescantia": {
+    "tr_name": "Telgraf çiçeği",
+    "scientific_name": "Tradescantia spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Deride tahriş (dermatit)"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Deride tahriş (dermatit)"
+      ]
+    },
+    "toxic_parts": "çiçek, meyve, yaprak, kök/soğan, özsu, tohum, gövde",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/inch-plant",
+      "https://plants.ces.ncsu.edu/plants/tradescantia/"
+    ],
+    "basis": "ASPCA",
+    "note": "ASPCA kaydı Tradescantia fluminensis içindir; belirti esas olarak deri tahrişidir.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Tulip": {
+    "tr_name": "Lale",
+    "scientific_name": "Tulipa spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Durgunluk / halsizlik"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "moderate",
+      "symptoms": [
+        "Aşırı salya",
+        "Kusma",
+        "İshal",
+        "Durgunluk / halsizlik"
+      ]
+    },
+    "toxic_parts": "çiçek, yaprak, kök/soğan",
+    "toxic_principle": "Tulipalin A and B",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tulip",
+      "https://plants.ces.ncsu.edu/plants/tulipa/"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Venus Flytrap": {
+    "tr_name": "Venüs sinekkapanı",
+    "scientific_name": "Dionaea muscipula",
+    "cat": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "dog": {
+      "toxic": false,
+      "severity": "safe",
+      "symptoms": []
+    },
+    "toxic_parts": "",
+    "toxic_principle": "",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/venus-fly-trap"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "Yucca": {
+    "tr_name": "Yuka",
+    "scientific_name": "Yucca spp.",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma"
+      ]
+    },
+    "toxic_parts": "",
+    "toxic_principle": "Saponins",
+    "sources": [
+      "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca"
+    ],
+    "basis": "ASPCA",
+    "note": "",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  },
+  "ZZ Plant (Zamioculcas zamiifolia)": {
+    "tr_name": "ZZ bitkisi (zamia)",
+    "scientific_name": "Zamioculcas zamiifolia",
+    "cat": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "İshal"
+      ]
+    },
+    "dog": {
+      "toxic": true,
+      "severity": "mild",
+      "symptoms": [
+        "Kusma",
+        "İshal"
+      ]
+    },
+    "toxic_parts": "yaprak",
+    "toxic_principle": "calcium oxalate",
+    "sources": [
+      "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+    ],
+    "basis": "NC State (hayvana özgü değil)",
+    "note": "ASPCA'da kayıt yok. Yalnızca NC State: zehirli (kalsiyum oksalat), 'Medium'; belirtiler insan/genel içindir.",
+    "verified": true,
+    "verified_by": "Duygu Gündüz",
+    "verified_date": "2026-12-08"
+  }
+}

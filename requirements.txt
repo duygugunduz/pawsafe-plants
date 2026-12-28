@@ -1,0 +1,15 @@
+# PawSafe Plants – Python bağımlılıkları
+# Sürümler, Google Colab'da (Python 3.13.16, Tesla T4 GPU) 2026-12-06 tarihinde
+# Aşama 0.5 hücresinin çıktısından alınmıştır (tekrarlanabilirlik için sabitlendi).
+
+tensorflow==2.21.0      # derin öğrenme (MobileNetV2, TFLite dönüştürme)
+numpy==2.4.6            # sayısal diziler
+pandas==2.2.3           # tablolar (train/val/test CSV'leri, raporlar)
+scikit-learn==1.6.1     # tabakalı bölme, SVM, ölçütler (F1, karışıklık matrisi)
+scikit-image==0.25.2    # HOG öznitelikleri (temel yöntem)
+opencv-python==4.14.0   # görüntü okuma, HSV histogramı, bulanıklık ölçümü
+imagehash==4.3.2        # algısal hash (pHash) ile neredeyse aynı kopyaları bulma
+Pillow==11.3.0          # görüntü açma / bozuk dosya kontrolü
+matplotlib==3.10.0      # grafikler
+seaborn==0.13.2         # karışıklık matrisi ısı haritası
+kaggle                  # veri setini Kaggle API ile indirme (yeni tip token için güncel sürüm)
