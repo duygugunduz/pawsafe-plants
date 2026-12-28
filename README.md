@@ -2,8 +2,6 @@
 
 Ev bitkisinin türünü fotoğraftan tanıyan ve bu türün **kedi ile köpek için zehirli olup olmadığını** gösteren, çevrimdışı çalışan Android uygulaması.
 
-Giresun Üniversitesi, Bilgisayarla Görü ve Görüntü İşleme dersi final projesi – Duygu Gündüz
-
 > Uygulama bilgilendirme amaçlıdır, veteriner tavsiyesi yerine geçmez. Hayvanınız bir bitki yediyse veterinere başvurun.
 
 ## Nasıl çalışır?
